@@ -1,5 +1,10 @@
 # Ibrahim# Ibrahim Focus — نسخة محدثة
-
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="ibrahim-focus-dark-icon-1024.png">
+    <img src="ibrahim-focus-icon-1024.png" width="160" alt="Ibrahim Focus">
+  </picture>
+</p>
 ## ما تم تعديله
 - إضافة `Lk.kt` لإدارة إعدادات القفل والتحقق من التطبيقات المفتوحة وكلمة المرور.
 - إضافة `NotifReceiver.kt` لاستقبال ضغط الإشعار وفتح التطبيق أو إرسال أمر إيقاف مؤقت.
