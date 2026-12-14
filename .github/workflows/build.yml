@@ -27,6 +27,16 @@ jobs:
         run: |
           if [ -f prepare.sh ]; then bash prepare.sh; fi
 
+      - name: Apply app icon
+        run: |
+          find . -name "ic_launcher*.png" -path "*mipmap*" | while read f; do
+            s=$(identify -format "%w" "$f")
+            convert app-icon.png -resize ${s}x${s} "$f"
+          done
+          find . -name icon.png -path "*assets*" | while read f; do
+            convert app-icon.png -resize 512x512 "$f"
+          done
+
       - name: Build debug APK
         run: gradle assembleDebug --stacktrace
 
